@@ -1,0 +1,7 @@
+flair
+my_sentence_piecer
+pandas
+segtok
+sentencepiece
+tensorflow
+tensorflow_datasets
